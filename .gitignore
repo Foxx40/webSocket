@@ -1,0 +1,24 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependency directories (Never upload these, they are massive)
+node_modules/
+jspm_packages/
+
+# Private Environment Variables (CRITICAL SECURITY)
+.env
+.env.local
+.env.production
+# Note: Do NOT add .env.example here, you WANT to share the example template!
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Operating System files
+.DS_Store
+Thumbs.db
